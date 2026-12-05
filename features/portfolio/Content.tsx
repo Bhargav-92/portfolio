@@ -1,15 +1,9 @@
-import { Download, MapPin, ArrowUpRight } from 'lucide-react'
+import {  MapPin, ArrowUpRight } from 'lucide-react'
 import profile from './profile.json'
 import type { Section } from './places'
 import Contact from './Contact'
 import Gallery from '../github/Gallery'
-export function ResumeLink() {
-  return (
-    <a className="primary" href="/bhargav-thakar-resume.pdf" download>
-      <Download size={16} /> Download résumé
-    </a>
-  )
-}
+
 export function SocialLinks() {
   return (
     <div className="socials">
