@@ -1,12 +1,12 @@
-import Link from 'next/link'
-import { Suspense } from 'react'
+import Gallery from '@/features/github/Gallery'
+import { catalogue } from '@/features/github/server'
+import { Content, SocialLinks } from '@/features/portfolio/Content'
+import { buildings, sections } from '@/features/portfolio/places'
+import profile from '@/features/portfolio/profile.json'
 import { ArrowLeft, MapPin } from 'lucide-react'
 import type { Metadata } from 'next'
-import { Content, ResumeLink, SocialLinks } from '@/features/portfolio/Content'
-import profile from '@/features/portfolio/profile.json'
-import { sections, buildings } from '@/features/portfolio/places'
-import { catalogue } from '@/features/github/server'
-import Gallery from '@/features/github/Gallery'
+import Link from 'next/link'
+import { Suspense } from 'react'
 export const metadata: Metadata = {
   title: profile.name,
   alternates: { canonical: '/portfolio' },
@@ -39,7 +39,6 @@ export default function Portfolio() {
               </a>
             ))}
           </nav>
-          <ResumeLink />
         </aside>
         <div className="folio-content">
           <section id="home" className="folio-intro">

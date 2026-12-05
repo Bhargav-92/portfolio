@@ -1,8 +1,8 @@
-import {  MapPin, ArrowUpRight } from 'lucide-react'
-import profile from './profile.json'
-import type { Section } from './places'
-import Contact from './Contact'
+import { ArrowUpRight, MapPin } from 'lucide-react'
 import Gallery from '../github/Gallery'
+import Contact from './Contact'
+import type { Section } from './places'
+import profile from './profile.json'
 
 export function SocialLinks() {
   return (
@@ -96,7 +96,6 @@ export function Content({ section }: { section: Section }) {
               <li key={a}>{a}</li>
             ))}
           </ul>
-          <ResumeLink />
         </>
       )
     case 'contact':
