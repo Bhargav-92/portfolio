@@ -105,11 +105,13 @@ button {
 }
 .brand {
   display: flex;
+  min-width: 0;
   align-items: center;
   gap: 15px;
 }
 .avatar-box {
   display: grid;
+  flex-shrink: 0;
   place-items: center;
   background: #eac887;
   border: 2px solid #725b3a;
@@ -127,6 +129,7 @@ button {
 }
 .brand h1,
 .wordmark {
+  text-wrap: balance;
   font: 400 clamp(15px, 1.7vw, 25px)/1.45 var(--pixel);
   letter-spacing: -1.1px;
   color: #314a33;
@@ -136,10 +139,6 @@ button {
   color: var(--muted);
   margin-top: 3px;
   font-weight: 600;
-}
-.brand p span {
-  color: #ac9d7d;
-  margin: 0 5px;
 }
 .masthead nav,
 .quick-link,
@@ -161,6 +160,7 @@ button {
 }
 .masthead nav {
   gap: 9px;
+  flex-shrink: 0;
 }
 .icon-button {
   display: inline-grid;
@@ -716,9 +716,11 @@ textarea {
 }
 .folio-bar {
   padding: 20px max(5vw, 16px);
+  gap: 16px;
   border-bottom: 2px solid var(--line);
 }
 .folio-bar .wordmark {
+  display: block;
   font-family: var(--pixel);
   font-size: 17px;
 }
@@ -783,11 +785,9 @@ textarea {
 }
 @keyframes arrive {
   from {
-    opacity: 0;
     transform: translateY(5px);
   }
   to {
-    opacity: 1;
     transform: translateY(0);
   }
 }
@@ -903,18 +903,32 @@ textarea {
   }
 }
 @media (max-width: 445px) {
-  .brand p span,
-  .brand p {
-    font-size: 0;
+  .masthead nav {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 4px;
   }
-  .brand p::before {
-    content: 'Bhargav Thakar';
-    font-size: 11px;
+  .masthead nav .icon-button {
+    width: 100%;
+  }
+  .brand p {
+    display: none;
   }
   .brand h1 {
+    font-size: 11px;
+    letter-spacing: -0.6px;
+  }
+  .folio-bar .wordmark {
+    font-size: 12px;
+  }
+  .folio-bar > a:last-child {
+    flex-shrink: 0;
     font-size: 12px;
   }
   .quick-link {
+    grid-column: 1 / -1;
+    justify-content: center;
+    padding: 5px 8px;
     font-size: 11px;
     gap: 3px;
   }

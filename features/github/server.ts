@@ -19,7 +19,7 @@ async function request(path: string, accept = 'application/vnd.github+json') {
   const response = await fetch(base + path, {
     headers: {
       Accept: accept,
-      'User-Agent': 'Pixel-Mohalla-Portfolio',
+      'User-Agent': 'Bhargav-Thakar',
       ...(process.env.GITHUB_TOKEN ? { Authorization: 'Bearer ' + process.env.GITHUB_TOKEN } : {}),
     },
     cache: 'no-store',

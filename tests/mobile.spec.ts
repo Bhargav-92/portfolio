@@ -1,5 +1,28 @@
 import { test, expect } from '@playwright/test'
 import { mkdirSync } from 'node:fs'
+import profile from '../features/portfolio/profile.json'
+
+test('the personal name fits beside the controls on narrow screens', async ({ page }) => {
+  await page.goto('/')
+  await expect(page).toHaveTitle(profile.name)
+  const heading = page.getByRole('heading', { name: profile.name, exact: true })
+  await page.evaluate(() => document.fonts.ready)
+  for (const width of [320, 375, 412]) {
+    await page.setViewportSize({ width, height: 800 })
+    const textRight = await heading.evaluate((element) => {
+      const text = document.createRange()
+      text.selectNodeContents(element)
+      return text.getBoundingClientRect().right
+    })
+    const controls = await page.getByRole('navigation', { name: 'Village controls' }).boundingBox()
+    expect(controls).toBeTruthy()
+    expect(textRight).toBeLessThanOrEqual(controls!.x)
+  }
+  await page.getByRole('link', { name: 'Quick Portfolio', exact: true }).click()
+  await expect(page).toHaveTitle(profile.name)
+  await expect(page.getByRole('link', { name: profile.name, exact: true })).toBeVisible()
+})
+
 test('mobile touch exploration, joystick, building entrance and contact form', async ({ page }) => {
   await page.goto('/')
   const guide = page.getByRole('button', { name: 'Village guide' })

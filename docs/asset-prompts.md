@@ -1,4 +1,4 @@
-# Pixel Mohalla art sources
+# Artwork for Bhargav Thakar
 
 The five sheets below were generated with the built-in OpenAI ImageGen tool. Each sheet was cut into independent transparent sprites. The village layout, terrain textures, paths, animation controllers and sound are original to this implementation.
 

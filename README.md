@@ -1,4 +1,4 @@
-# Pixel Mohalla
+# Bhargav Thakar
 
 A little village. A developer's world.
 

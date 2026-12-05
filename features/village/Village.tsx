@@ -19,6 +19,7 @@ import {
   X,
 } from 'lucide-react'
 import { buildings, placeName, sections } from '../portfolio/places'
+import profile from '../portfolio/profile.json'
 import type { GameHandle } from './engine/bridge'
 import { Ambience } from './engine/audio'
 import { Joystick } from './Joystick'
@@ -162,10 +163,8 @@ export default function Village() {
             <img src="/assets/village/visitor.png" alt="" />
           </span>
           <div>
-            <h1>Pixel Mohalla</h1>
-            <p>
-              Bhargav Thakar <span>/</span> Front-End Developer
-            </p>
+            <h1>{profile.name}</h1>
+            <p>{profile.role}</p>
           </div>
         </div>
         <nav aria-label="Village controls">
@@ -208,7 +207,7 @@ export default function Village() {
           className="engine"
           role="application"
           tabIndex={0}
-          aria-label="Explore Pixel Mohalla"
+          aria-label="Explore the village"
           aria-describedby="movement-help"
         />
         <div className="map-stamp">

@@ -40,7 +40,7 @@ for obj in sorted(items, key=lambda item: item["y"]):
 preview = scene.crop((263, 160, 863, 475)).resize((1200, 630), Image.Resampling.NEAREST)
 preview.convert("RGB").save(root / "social.png", optimize=True)
 manifest = {
-    "art": "Original sprite artwork generated for Pixel Mohalla using OpenAI ImageGen.",
+    "art": "Original sprite artwork generated for Bhargav Thakar using OpenAI ImageGen.",
     "licensing": {
         "village": "Original generated and authored project assets. No third-party sprite pack is included.",
         "fonts": "DM Sans and Press Start 2P are licensed under SIL OFL 1.1. Copies in /licenses/.",

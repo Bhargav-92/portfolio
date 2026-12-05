@@ -24,7 +24,7 @@ export const conversations: Record<string, Conversation> = {
     name: 'Chaiwala',
     role: 'Keeper of the tea stall',
     lines: [
-      'Kem cho, bhai! Welcome to Pixel Mohalla. Chai pisho?',
+      'Kem cho, bhai! Welcome to the chowk. Chai pisho?',
       'Around here we measure a good conversation in empty chai glasses.',
     ],
   },

@@ -8,7 +8,7 @@ import { sections, buildings } from '@/features/portfolio/places'
 import { catalogue } from '@/features/github/server'
 import Gallery from '@/features/github/Gallery'
 export const metadata: Metadata = {
-  title: 'Bhargav Thakar | Quick Portfolio',
+  title: profile.name,
   alternates: { canonical: '/portfolio' },
 }
 export const revalidate = 3600
@@ -24,7 +24,7 @@ export default function Portfolio() {
       </a>
       <header className="folio-bar">
         <Link className="wordmark" href="/">
-          Pixel Mohalla
+          {profile.name}
         </Link>
         <Link href="/">
           <ArrowLeft size={16} /> Return to village
