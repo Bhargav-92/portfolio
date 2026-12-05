@@ -1,0 +1,154 @@
+{
+  "art": "Original sprite artwork generated for Pixel Mohalla using OpenAI ImageGen.",
+  "licensing": {
+    "village": "Original generated and authored project assets. No third-party sprite pack is included.",
+    "fonts": "DM Sans and Press Start 2P are licensed under SIL OFL 1.1. Copies in /licenses/.",
+    "profile": "The GitHub account avatar and owner-supplied r\u00e9sum\u00e9 are personal portfolio assets."
+  },
+  "atlas": {
+    "image": "sprites.png",
+    "frames": "sprites.json",
+    "size": [
+      1024,
+      321
+    ],
+    "origin": [
+      0.5,
+      1
+    ]
+  },
+  "ground": {
+    "path": "terrain.png",
+    "dimensions": [
+      1024,
+      736
+    ],
+    "tileSize": [
+      16,
+      16
+    ]
+  },
+  "world": {
+    "path": "mohalla.tmj",
+    "dimensions": [
+      1120,
+      672
+    ],
+    "collisionLayer": "Collision",
+    "interactionLayer": "Entrances",
+    "units": "World pixels, bottom-center sprite origin"
+  },
+  "animations": {
+    "walk": {
+      "south": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "west": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "east": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "north": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "framePrefix": "walk-",
+      "fps": 8
+    },
+    "idle": "First directional frame with breathing",
+    "environment": "Steam, ripples, birds, butterflies, foliage, signs, sleeping cat, lamplight and fireflies"
+  },
+  "portraits": {
+    "chaiwala": {
+      "path": "portraits/chaiwala.png",
+      "dimensions": [
+        22,
+        35
+      ]
+    },
+    "github": {
+      "path": "portraits/github.png",
+      "dimensions": [
+        25,
+        36
+      ]
+    },
+    "linkedin": {
+      "path": "portraits/linkedin.png",
+      "dimensions": [
+        14,
+        35
+      ]
+    },
+    "twitter": {
+      "path": "portraits/twitter.png",
+      "dimensions": [
+        17,
+        35
+      ]
+    },
+    "photographer": {
+      "path": "portraits/photographer.png",
+      "dimensions": [
+        17,
+        35
+      ]
+    },
+    "aaji": {
+      "path": "portraits/aaji.png",
+      "dimensions": [
+        26,
+        35
+      ]
+    },
+    "artisan": {
+      "path": "portraits/artisan.png",
+      "dimensions": [
+        17,
+        35
+      ]
+    },
+    "gardener": {
+      "path": "portraits/gardener.png",
+      "dimensions": [
+        14,
+        35
+      ]
+    },
+    "neighbor": {
+      "path": "portraits/neighbor.png",
+      "dimensions": [
+        19,
+        35
+      ]
+    }
+  },
+  "ui": {
+    "visitor": {
+      "path": "visitor.png",
+      "dimensions": [
+        68,
+        72
+      ]
+    },
+    "preview": {
+      "path": "social.png",
+      "dimensions": [
+        1200,
+        630
+      ]
+    }
+  }
+}

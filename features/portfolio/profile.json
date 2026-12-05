@@ -1,0 +1,76 @@
+{
+  "name": "Bhargav Thakar",
+  "role": "Front-End Developer",
+  "location": "Rajkot, Gujarat",
+  "email": "tkr.bhargav92@gmail.com",
+  "intro": "I build modern, responsive and user-friendly web interfaces using React.js, Next.js and TypeScript.",
+  "bio": "I’m a front-end developer with 2+ years of experience. I enjoy turning ideas into real products, from reusable interface components to data-heavy applications.",
+  "availability": "Open to discussing projects, opportunities and ideas.",
+  "interests": ["Gym", "Movies", "Travel", "Coding"],
+  "philosophy": "Keep building. Keep learning.",
+  "social": {
+    "github": "https://github.com/Bhargav-92",
+    "linkedin": "https://www.linkedin.com/in/bhargav-thakar-378700220",
+    "twitter": "https://twitter.com/tkrbhargav"
+  },
+  "education": [
+    [
+      "Awarded December 2025",
+      "Master of Computer Applications",
+      "RK University · First Class with Distinction"
+    ],
+    [
+      "2021–2023",
+      "Bachelor of Computer Application",
+      "RK University · First Class with Distinction · CGPA 9.0"
+    ],
+    ["2019–2020", "Higher Secondary", "G.K. Dholakiya School, Rajkot · 80.71%"]
+  ],
+  "jobs": [
+    {
+      "period": "May 2023 – Present",
+      "role": "Front-End Developer",
+      "company": "Auranics Solution, Rajkot",
+      "tasks": [
+        "Build responsive interfaces using React.js, TypeScript and Next.js.",
+        "Develop reusable components and data-heavy interfaces with Tailwind CSS, shadcn/ui and Material UI.",
+        "Work with forms, authentication, role-based access control and Git/GitHub."
+      ]
+    },
+    {
+      "period": "Nov 2022 – Mar 2023",
+      "role": "Junior Front-End Developer",
+      "company": "ICEBIT, Rajkot",
+      "tasks": [
+        "Developed responsive React.js interfaces on live projects.",
+        "Contributed to live projects for Sunshine Group of Colleges and Top India Elevator.",
+        "Contributed to UI requirements and user experience improvements."
+      ]
+    }
+  ],
+  "skills": {
+    "Frontend": [
+      "React.js",
+      "Next.js",
+      "TypeScript",
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "React Hook Form",
+      "React Query",
+      "TanStack Table"
+    ],
+    "Backend": ["Node.js", "Prisma", "Express"],
+    "Databases": ["MySQL", "PostgreSQL", "MongoDB"],
+    "UI/UX": ["Responsive UI", "Tailwind CSS", "shadcn/ui", "Material UI", "Bootstrap"],
+    "Development tools": ["Git", "GitHub"],
+    "Infrastructure and deployment": ["Vercel"]
+  },
+  "achievements": [
+    "University Ranker, 2021",
+    "Gold Medalist in BCA, 2023",
+    "Grand Finale team member, New India Vibrant Hackathon, 2023",
+    "B2 Business English Certificate, Cambridge Assessment"
+  ],
+  "languages": ["Gujarati", "English", "Hindi"]
+}
